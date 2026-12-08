@@ -4,7 +4,7 @@
   "date": "2026-12-18",
   "draft": true,
   "items": [
-    { "type": "song", "slug": "we-will-all-go-together", "leader": "" },
+    { "type": "song", "slug": "always-look-on-the-bright-side", "leader": "" },
     { "type": "speech", "slug": "welcome", "reader": "" },
     { "type": "song", "slug": "they-may-bury-my-body", "leader": "" },
     { "type": "speech", "slug": "timelines", "reader": "" },
@@ -18,7 +18,6 @@
     { "type": "speech", "slug": "who-shows-up", "reader": "" },
     { "type": "song", "slug": "brighter-than-today", "leader": "" },
     { "type": "speech", "slug": "closing", "reader": "", "tentative": true, "note": "Hold on, but what if there's no closing speech?" },
-    { "type": "song", "slug": "lean-on-me", "leader": "" },
-    { "type": "song", "slug": "always-look-on-the-bright-side", "leader": "" }
+    { "type": "song", "slug": "lean-on-me", "leader": "" }
   ]
 }

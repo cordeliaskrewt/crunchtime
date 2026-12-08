@@ -1,6 +1,6 @@
 ---
 title: Timelines
-author:
+author: Quinn Dougherty, with Tarski
 ---
 
 _If the world will be very different in five years,_

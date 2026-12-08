@@ -1,14 +1,55 @@
-{title: Hymn of Breaking Strain}
-{artist: Rudyard Kipling}
-{key: }
-{x_todo: lyrics and chords not yet entered}
+{title: Hymn to Breaking Strain}
+{composer: Leslie Fish}
+{lyricist: Rudyard Kipling (adapted)}
+{key: Em}
+# Chords from an Ultimate Guitar chart ("trying to be close to the original").
+{comment: Adapted from Rudyard Kipling's poem "Hymn of Breaking Strain" (1935).}
 
-# Paste lyrics here in ChordPro format. Example:
-#   {start_of_verse}
-#   [G]Chords go in [C]brackets right be[G]fore the syllable
-#   {end_of_verse}
-#   {start_of_chorus}
-#   ...
-#   {end_of_chorus}
-# Blank lines separate stanzas; each stanza becomes one projector slide.
-# Delete the x_todo line above once lyrics are in.
+{start_of_verse}
+[Em]The careful text-books [G]measure – [A]Let all who [C]build beware!
+[Em]The load, the shock, [G]the [A]pressure material [C]can bear:
+[Em]So, when the [A]buckled girder [C]lets [D]down [Em]the grinding span
+[Em]The blame of loss, [A]or [C]murder, is [D]laid [Em]upon the man
+[C]Not on the [D]Steel – [Em]the Man!
+{end_of_verse}
+
+{start_of_verse}
+[Em]But, in our daily dealing [G]with [A]stone and steel, [C]we find
+[Em]The Gods have no such [G]feeling of [A]justice toward [C]mankind
+[Em]To no set gauge [A]they make [C]us, for [D]no [Em]laid course prepare
+[Em]In time they [A]overtake us [C]with [D]loads we [Em]cannot bear:
+[C]Too merciless [D]to bear [Em]
+{end_of_verse}
+
+{start_of_verse}
+[Em]The prudent text-books give [G]it in [A]tables at the [C]end
+[Em]The stress that shears a [G]rivet, or [A]makes a [C]tie-bar bend
+[Em]What traffic [A]wrecks macadam – [C]what [D]concrete [Em]should endure
+[Em]But we, poor Sons [A]of Adam, [C]have no [D]such [Em]literature
+[C]To warn us or [D]make [Em]sure!
+{end_of_verse}
+
+{start_of_verse}
+[Em]We hold all Earth to [G]plunder – all [A]Time and [C]Space as well
+[Em]Too wonder-stale to wonder [G]at each [A]new miracle [C]
+[Em]Till in the [A]mid-illusion of [C]Godhood [D]'neath [Em]our hand
+[Em]Falls multiple [A]confusion on [C]all we [D]did [Em]or planned
+[C]The mighty [D]works we [Em]planned
+{end_of_verse}
+
+{start_of_verse}
+[Em]We only in Creation – how [G]much [A]luckier the [C]bridge and rail!
+[Em]Abide the twin damnation: [G]to fail [A]and know we [C]fail
+[Em]Yet we – by which [A]sole token [C]we [D]know we [Em]once were Gods
+[Em]Take shame in [A]being broken, [C]however [D]great [Em]the odds
+[C]The Burden or [D]the [Em]Odds
+{end_of_verse}
+
+{start_of_verse}
+[Em]Oh, veiled and secret [G]Power, whose [A]paths we seek [C]in vain
+[Em]Be with us in our hour of [G]overthrow [A]and pain [C]
+[Em]That we – by which [A]sure [C]token we [D]know [Em]Thy ways are true
+[Em]In spite of being [A]broken, or [Em]because of being [A7]broken
+[C]Rise up and [D]build [Em]anew
+[C]Stand up and [D]build [Em]anew!
+{end_of_verse}

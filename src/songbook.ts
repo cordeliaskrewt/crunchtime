@@ -169,6 +169,20 @@ if (songsEl) {
     .join('');
 }
 
+// Keep --draft-h / --nav-h in sync with the sticky banner and nav heights
+// (the banner wraps to several lines on phones), so the sticky nav, the
+// sidebar, and anchor scrolling all sit below them.
+function syncStickyOffsets(): void {
+  const root = document.documentElement.style;
+  const banner = document.querySelector<HTMLElement>('.draft-banner');
+  const nav = document.querySelector<HTMLElement>('.site-nav');
+  root.setProperty('--draft-h', `${banner?.offsetHeight ?? 0}px`);
+  root.setProperty('--nav-h', `${nav?.offsetHeight ?? 0}px`);
+}
+syncStickyOffsets();
+const stickyObserver = new ResizeObserver(syncStickyOffsets);
+document.querySelectorAll('.draft-banner, .site-nav').forEach((el) => stickyObserver.observe(el));
+
 // Songs are rendered client-side, after the browser's initial jump-to-anchor,
 // so re-apply the hash once the content exists (and again after webfonts reflow).
 function scrollToHash(): void {
