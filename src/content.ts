@@ -1,5 +1,6 @@
 import programJson from '../content/program.json';
 import { parseChordPro, type Song } from './chordpro';
+import { groupScores, type Score } from './scores';
 import { parseSpeech, type Speech } from './speech';
 
 export interface SongProgramItem {
@@ -61,3 +62,12 @@ export const speechesBySlug: Record<string, Speech> = Object.fromEntries(
     return [slug, parseSpeech(raw, slug)];
   }),
 );
+
+// Sheet music: Vite copies each file into the build and gives us its URL.
+const scoreUrls = import.meta.glob('/content/scores/*.{pdf,musicxml}', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+export const scoresBySlug: Record<string, Score[]> = groupScores(scoreUrls);

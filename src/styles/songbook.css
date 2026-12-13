@@ -119,6 +119,46 @@
   align-self: center;
 }
 
+.song-scores {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin-top: 0.45rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.song-scores-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.song-scores ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.song-scores a {
+  color: inherit;
+  text-underline-offset: 0.15em;
+}
+
+.song-scores a:hover {
+  color: var(--accent);
+}
+
+.score-version {
+  font-style: italic;
+}
+
 .song-todo {
   margin: 0.5rem 0 0;
   font-style: italic;

@@ -68,6 +68,17 @@ This is the tradition known as secular solstice…
 
 2. Add `{ "type": "speech", "slug": "<slug>", "reader": "" }` to `content/program.json`. The file holds what the speech *is* (title, author); `program.json` holds this event's details (`reader`, `tentative`, `note`). On the program page, the author shows as "By …" and the reader as "Read by …".
 
+## Adding sheet music
+
+Put files in `content/scores/` named `<song-slug>--<version>.<ext>`, where `<ext>` is `pdf` or `musicxml`:
+
+```
+content/scores/such-times--solo-vocal.pdf
+content/scores/such-times--solo-vocal.musicxml
+```
+
+The songbook lists each version under its song as "Sheet music: solo vocal — PDF · MusicXML" (whichever formats exist). The slug must match the song's `.cho` filename. To make a PDF from MusicXML: `mscore -o out.pdf in.musicxml`.
+
 ## Deck controls (`/deck/`)
 
 - **Next slide:** `ArrowRight`, `ArrowDown`, `PageDown`, `Space`, or click

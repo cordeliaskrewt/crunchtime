@@ -2,7 +2,8 @@ import './styles/base.css';
 import './styles/songbook.css';
 import type { Section } from './chordpro';
 import { applyDraftNotice } from './draft';
-import { program, songsBySlug, type SongProgramItem } from './content';
+import { program, scoresBySlug, songsBySlug, type SongProgramItem } from './content';
+import type { Score } from './scores';
 import { creditSpans, escapeHtml, formatDate } from './utils';
 
 applyDraftNotice();
@@ -111,6 +112,24 @@ function renderSection(section: Section): string {
   return `<div class="stanza stanza-${section.kind}">${label}${linesHtml}</div>`;
 }
 
+function renderScores(slug: string, scores: Score[] | undefined): string {
+  if (!scores?.length) return '';
+  const items = scores
+    .map((score) => {
+      const links = [
+        score.files.pdf
+          ? `<a href="${escapeHtml(score.files.pdf)}" target="_blank" rel="noopener">PDF</a>`
+          : '',
+        score.files.musicxml
+          ? `<a href="${escapeHtml(score.files.musicxml)}" download="${escapeHtml(`${slug}--${score.version}.musicxml`)}">MusicXML</a>`
+          : '',
+      ].filter(Boolean);
+      return `<li><span class="score-version">${escapeHtml(score.version.replaceAll('-', ' '))}</span> ${links.join(' · ')}</li>`;
+    })
+    .join('');
+  return `<div class="song-scores no-print"><span class="song-scores-label">Sheet music</span><ul>${items}</ul></div>`;
+}
+
 const songItems = program.items.filter(
   (item): item is SongProgramItem => item.type === 'song',
 );
@@ -160,6 +179,7 @@ if (songsEl) {
           <header class="song-header">
             <h2 class="song-title">${escapeHtml(title)}${tentative}</h2>
             ${metaParts.length > 0 ? `<div class="song-meta">${metaParts.join('')}</div>` : ''}
+            ${renderScores(item.slug, scoresBySlug[item.slug])}
             ${todoHtml}
           </header>
           ${sectionsHtml}
