@@ -9,8 +9,9 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "program:pdf": "mkdir -p public/assets && typst compile --root . --font-path print/fonts print/program.typ public/assets/program.pdf",
-    "program": "bun run program:pdf"
+    "program:pdf": "typst compile --root . --font-path print/fonts print/program.typ print/program.pdf",
+    "program": "bun run program:pdf",
+    "program:site": "bun run program:pdf && mkdir -p public/assets && cp print/program.pdf public/assets/program.pdf"
   },
   "dependencies": {
     "marked": "^15.0.0",

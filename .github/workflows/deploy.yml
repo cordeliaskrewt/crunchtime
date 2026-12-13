@@ -38,9 +38,9 @@ jobs:
         with:
           typst-version: '0.15'
 
-      # print/program.typ -> public/assets/program.pdf, served at assets/program.pdf
+      # print/program.typ -> print/program.pdf -> public/assets/program.pdf (served at assets/program.pdf)
       - name: Build printable program
-        run: bun run program:pdf
+        run: bun run program:site
 
       - name: Build site
         run: bun run build

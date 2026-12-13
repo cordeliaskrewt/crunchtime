@@ -2,6 +2,7 @@ node_modules
 dist
 .DS_Store
 *.local
-# built by `bun run program:pdf` (CI builds it on deploy)
-public/assets/program.pdf
-print/program.pdf
+# PDFs are build output (print/program.pdf; CI copies it into the site).
+# Sheet music is the exception: the songbook serves it from content/scores/.
+*.pdf
+!content/scores/*.pdf

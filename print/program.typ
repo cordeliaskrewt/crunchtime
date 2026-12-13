@@ -3,7 +3,7 @@
 // Reads content/program.json, plus each song's .cho and each speech's .md for
 // titles and credits, so it stays in step with the website.
 //
-//   bun run program:pdf                      # imposed: 2 landscape letter sheets
+//   bun run program:pdf                      # -> print/program.pdf (imposed: 2 landscape letter sheets)
 //   bun run program:pdf -- --input layout=reading   # 4 half-letter pages in reading order
 //
 // Printing the imposed PDF: letter, landscape, double-sided, flip on SHORT edge,
@@ -424,11 +424,20 @@
     place(dx: x - 6pt, dy: y + 7pt, box(width: 12pt, align(center,
       text(font: mono, size: 5pt, fill: bone.transparentize(30%))[#it.n])))
   }
-  // the path out of the longest night
+  // the path out of the longest night: arcs over the row, then dives onto the dawn
+  let tip = (x1 + 0.33in, y - 0.035in)            // just above the dawn's dome
+  let ctrl = (x1 + 0.08in, y - 0.6in)
+  let (ux, uy) = ((tip.at(0) - ctrl.at(0)) / 1in, (tip.at(1) - ctrl.at(1)) / 1in)
+  let norm = calc.sqrt(ux * ux + uy * uy)
+  let (ux, uy) = (ux / norm, uy / norm)             // direction the arrow travels at the end
+  let head = 0.1in
+  let base = (tip.at(0) - head * ux, tip.at(1) - head * uy)
   place(curve(stroke: (paint: gold, thickness: 0.7pt, dash: "dashed"),
     curve.move((x0 + 0.4 * step, y - 0.08in)),
-    curve.quad((x0 + (n - 1) * step * 0.6, y - 0.42in), (x1 + 0.28in, y - 0.18in))))
-  place(polygon(fill: gold, stroke: none, (x1 + 0.32in, y - 0.17in), (x1 + 0.22in, y - 0.24in), (x1 + 0.24in, y - 0.12in)))
+    curve.quad(ctrl, base)))
+  place(polygon(fill: gold, stroke: none, tip,
+    (base.at(0) - 0.045in * uy, base.at(1) + 0.045in * ux),
+    (base.at(0) + 0.045in * uy, base.at(1) - 0.045in * ux)))
   // dawn: half a sun on the line
   place(dx: x1 + 0.18in, dy: y - 0.02in, box(width: 0.3in, height: 0.15in, clip: true,
     circle(radius: 0.15in, fill: gold.transparentize(20%), stroke: none)))
@@ -442,10 +451,8 @@
   }
   place(dx: 0.55in, dy: 0.75in, block(width: W - 1.15in, {
     set par(leading: 0.5em, justify: false)
-    text(size: 19pt, style: "italic")[“All we have to decide is what to do with the time that is given us.”]
-    v(4pt)
-    align(right, text(font: mono, size: 6.5pt, fill: gold, tracking: 0.2em)[— GANDALF, IN TOLKIEN’S #emph[FELLOWSHIP]])
-    v(26pt)
+    text(size: 19pt, style: "italic")[All we have to decide is what to do with the time that is given us.]
+    v(30pt)
     let welcome = first-paragraph(speech-info("welcome").body)
     if welcome != none {
       set par(leading: 0.55em, justify: true)
