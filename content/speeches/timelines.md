@@ -12,6 +12,7 @@ _Let me not become attached to beliefs I do not want._
 
 Five years is, of course, arbitrary. The unit years is, as well, up for debate. I do not mean to make any claims, bets, or omens anchored to this specific number, its a stand-in. 
 
+...
 
 So...
 
