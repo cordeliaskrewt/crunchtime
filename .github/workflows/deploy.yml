@@ -33,6 +33,15 @@ jobs:
       - name: Run tests
         run: bun run test
 
+      - name: Setup Typst
+        uses: typst-community/setup-typst@v5
+        with:
+          typst-version: '0.15'
+
+      # print/program.typ -> public/assets/program.pdf, served at assets/program.pdf
+      - name: Build printable program
+        run: bun run program:pdf
+
       - name: Build site
         run: bun run build
 

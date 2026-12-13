@@ -2,3 +2,6 @@ node_modules
 dist
 .DS_Store
 *.local
+# built by `bun run program:pdf` (CI builds it on deploy)
+public/assets/program.pdf
+print/program.pdf
