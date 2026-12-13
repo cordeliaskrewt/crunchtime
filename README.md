@@ -53,6 +53,8 @@ Other scripts:
 
 (`"tentative"` is optional.)
 
+Who plays what: the top-level `"band"` in `program.json` (e.g. `{ "guitar": "Quinn" }`) applies to every song. A song can add players or replace one with its own `"band"`, e.g. `"band": { "piano": "Debra" }`; an empty name (`"guitar": ""`) drops that instrument for the song. The lineup shows on the program and in the songbook.
+
 ## Adding a speech
 
 1. Create `content/speeches/<slug>.md` with YAML frontmatter, then the text in Markdown:

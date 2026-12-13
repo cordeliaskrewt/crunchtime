@@ -3,21 +3,22 @@
   "subtitle": "A microsolstice",
   "date": "2026-12-18",
   "draft": true,
+  "band": { "guitar": "Quinn", "piano": "Mauricio" },
   "items": [
     { "type": "song", "slug": "always-look-on-the-bright-side", "leader": "" },
     { "type": "speech", "slug": "welcome", "reader": "" },
-    { "type": "song", "slug": "they-may-bury-my-body", "leader": "" },
+    { "type": "song", "slug": "they-may-bury-my-body", "leader": "", "band": { "piano": "" } },
     { "type": "speech", "slug": "timelines", "reader": "" },
     { "type": "song", "slug": "five-years", "leader": "" },
     { "type": "speech", "slug": "if-you-werent-busy", "reader": "", "note": "Quaker style: 100 seconds of silence, with call-outs welcome." },
-    { "type": "song", "slug": "such-times", "leader": "" },
-    { "type": "song", "slug": "bring-the-light", "leader": "" },
+    { "type": "song", "slug": "such-times", "leader": "", "band": { "violin": "Viv" } },
+    { "type": "song", "slug": "bring-the-light", "leader": "", "band": { "piano": "Debra" } },
     { "type": "speech", "slug": "after-bring-the-light", "reader": "" },
-    { "type": "song", "slug": "artesian-water", "leader": "" },
+    { "type": "song", "slug": "artesian-water", "leader": "", "band": { "piano": "Debra" } },
     { "type": "song", "slug": "hymn-of-breaking-strain", "leader": "", "tentative": true },
     { "type": "speech", "slug": "who-shows-up", "reader": "" },
-    { "type": "song", "slug": "brighter-than-today", "leader": "" },
+    { "type": "song", "slug": "brighter-than-today", "leader": "", "band": { "piano": "Debra" } },
     { "type": "speech", "slug": "closing", "reader": "", "tentative": true, "note": "Hold on, but what if there's no closing speech?" },
-    { "type": "song", "slug": "lean-on-me", "leader": "" }
+    { "type": "song", "slug": "lean-on-me", "leader": "", "band": { "piano": "Debra" } }
   ]
 }

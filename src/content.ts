@@ -1,5 +1,6 @@
 import programJson from '../content/program.json';
 import { parseChordPro, type Song } from './chordpro';
+import type { Band } from './utils';
 import { groupScores, type Score } from './scores';
 import { parseSpeech, type Speech } from './speech';
 
@@ -8,6 +9,8 @@ export interface SongProgramItem {
   slug: string;
   leader: string;
   tentative?: boolean;
+  /** Players for this song, by instrument; merged over the program's `band`. */
+  band?: Band;
 }
 
 export interface SpeechProgramItem {
@@ -27,6 +30,8 @@ export interface Program {
   date: string;
   /** While true: DRAFT / organizers-only banner on every page, and noindex. */
   draft?: boolean;
+  /** Who plays what on every song, unless a song's own `band` says otherwise. */
+  band?: Band;
   items: ProgramItem[];
 }
 

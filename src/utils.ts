@@ -47,3 +47,17 @@ export function creditSpans(credits: { label: string; value: string }[]): string
     `<span class="credit">${label ? `<span class="credit-label">${escapeHtml(label)}${label === '©' || / by$/.test(label) ? '' : ':'}</span> ` : ''}${escapeHtml(value)}</span>`,
   );
 }
+
+/** Instrument -> player, e.g. `{ "guitar": "Quinn" }`. An empty name drops that instrument. */
+export type Band = Record<string, string>;
+
+/** The song's band: program defaults first, then the song's own players (which win per instrument). */
+export function songBand(defaults: Band | undefined, own: Band | undefined): [string, string][] {
+  const merged: Band = { ...defaults, ...own };
+  return Object.entries(merged).filter(([, name]) => name.trim() !== '');
+}
+
+/** "Quinn (guitar), Mauricio (piano)" */
+export function formatBand(band: [string, string][]): string {
+  return band.map(([instrument, name]) => `${name} (${instrument})`).join(', ');
+}

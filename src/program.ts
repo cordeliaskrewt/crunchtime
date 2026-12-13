@@ -3,7 +3,7 @@ import './styles/program.css';
 import { marked } from 'marked';
 import { applyDraftNotice } from './draft';
 import { program, songsBySlug, speechesBySlug } from './content';
-import { creditSpans, escapeHtml, formatDate } from './utils';
+import { creditSpans, escapeHtml, formatBand, formatDate, songBand } from './utils';
 
 applyDraftNotice();
 
@@ -36,6 +36,10 @@ if (listEl) {
         if (song) metaParts.push(...creditSpans(song.credits));
         if (item.leader) {
           metaParts.push(`<span>Led by ${escapeHtml(item.leader)}</span>`);
+        }
+        const band = songBand(program.band, item.band);
+        if (band.length > 0) {
+          metaParts.push(`<span class="song-band">${escapeHtml(formatBand(band))}</span>`);
         }
 
         return `

@@ -4,7 +4,7 @@ import type { Section } from './chordpro';
 import { applyDraftNotice } from './draft';
 import { program, scoresBySlug, songsBySlug, type SongProgramItem } from './content';
 import type { Score } from './scores';
-import { creditSpans, escapeHtml, formatDate } from './utils';
+import { creditSpans, escapeHtml, formatBand, formatDate, songBand } from './utils';
 
 applyDraftNotice();
 
@@ -167,6 +167,10 @@ if (songsEl) {
       }
       if (item.leader) {
         metaParts.push(`<span>Led by ${escapeHtml(item.leader)}</span>`);
+      }
+      const band = songBand(program.band, item.band);
+      if (band.length > 0) {
+        metaParts.push(`<span class="song-band">${escapeHtml(formatBand(band))}</span>`);
       }
 
       const todoHtml = song?.todo
