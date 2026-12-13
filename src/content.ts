@@ -28,6 +28,8 @@ export interface Program {
   title: string;
   subtitle: string;
   date: string;
+  /** Where it happens (shown in the printed program). */
+  location?: string;
   /** While true: DRAFT / organizers-only banner on every page, and noindex. */
   draft?: boolean;
   /** Who plays what on every song, unless a song's own `band` says otherwise. */
