@@ -2496,90 +2496,84 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <note default-x="130.81" default-y="-477.6">
+      <note>
         <pitch>
           <step>C</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
       </note>
-      <note default-x="161.97" default-y="-472.6">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
     </measure>
     <measure number="7">
-      <note default-x="90.1" default-y="-447.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>24</duration>
         <tie type="start" />
         <voice>1</voice>
         <type>half</type>
-        <stem>down</stem>
         <notations>
           <tied type="start" />
         </notations>
       </note>
-      <note default-x="146.34" default-y="-447.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note default-x="171.33" default-y="-452.6">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note default-x="193.43" default-y="-447.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note default-x="215.53" default-y="-452.6">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2588,16 +2582,15 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" bracket="no" />
         </notations>
       </note>
-      <note default-x="235.33" default-y="-457.6">
+      <note>
         <pitch>
           <step>G</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2606,14 +2599,13 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="255.05" default-y="-467.6">
+      <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2622,7 +2614,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -2630,21 +2621,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="8">
-      <note default-x="13.96" default-y="-472.6">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-467.6" />
-        <stem>down</stem>
       </note>
-      <note default-x="85.24" default-y="-482.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
@@ -2654,31 +2661,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="104.96" default-y="-472.6">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="124.67" default-y="-462.6">
+      <note>
         <pitch>
           <step>F</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2687,7 +2675,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -2695,21 +2682,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="9">
-      <note default-x="13.96" default-y="-487.6">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-487.6" />
-        <stem>up</stem>
       </note>
-      <note default-x="117.05" default-y="-482.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
@@ -2719,31 +2722,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="136.77" default-y="-477.6">
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="156.48" default-y="-472.6">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2752,7 +2736,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -2760,66 +2743,62 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="10">
-      <note default-x="13.96" default-y="-447.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>24</duration>
         <tie type="start" />
         <voice>1</voice>
         <type>half</type>
-        <stem>down</stem>
         <notations>
           <tied type="start" />
         </notations>
       </note>
-      <note default-x="86.48" default-y="-447.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note default-x="111.47" default-y="-452.6">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note default-x="133.57" default-y="-447.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note default-x="155.67" default-y="-452.6">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2828,16 +2807,15 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" bracket="no" />
         </notations>
       </note>
-      <note default-x="175.47" default-y="-457.6">
+      <note>
         <pitch>
           <step>G</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2846,14 +2824,13 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="195.19" default-y="-467.6">
+      <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2862,7 +2839,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -2870,21 +2846,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="11">
-      <note default-x="13.96" default-y="-472.6">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-467.6" />
-        <stem>down</stem>
       </note>
-      <note default-x="85.24" default-y="-482.6">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
@@ -2894,31 +2886,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="104.96" default-y="-472.6">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="124.67" default-y="-462.6">
+      <note>
         <pitch>
           <step>F</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -2927,7 +2900,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -2935,42 +2907,39 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="12">
-      <note default-x="90.1" default-y="-526.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">begin</beam>
         <notations>
           <slur type="start" bezier-x="11.871166" bezier-y="-11.489944" number="1" />
         </notations>
       </note>
-      <note default-x="113.58" default-y="-521.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>up</stem>
         <beam number="1">end</beam>
       </note>
-      <note default-x="137.06" default-y="-526.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>4</octave>
+          <octave>3</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="155.07" default-y="-526.13" />
-        <stem>up</stem>
         <notations>
           <slur type="stop" number="1" bezier-x="-12.580747" bezier-y="-10.708325" />
         </notations>
@@ -2989,90 +2958,84 @@ encouraged to ad lib them with their right hand.</words>
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <note default-x="302.94" default-y="-516.13">
+      <note>
         <pitch>
           <step>C</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
       </note>
-      <note default-x="333.89" default-y="-511.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
     </measure>
     <measure number="14">
-      <note default-x="13.96" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>24</duration>
         <tie type="start" />
         <voice>1</voice>
         <type>half</type>
-        <stem>down</stem>
         <notations>
           <tied type="start" />
         </notations>
       </note>
-      <note default-x="83.59" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note default-x="114.53" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note default-x="136.63" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note default-x="158.74" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3081,16 +3044,15 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" bracket="no" />
         </notations>
       </note>
-      <note default-x="183.15" default-y="-496.13">
+      <note>
         <pitch>
           <step>G</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3099,14 +3061,13 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="207.56" default-y="-506.13">
+      <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3115,7 +3076,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -3123,21 +3083,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="15">
-      <note default-x="13.96" default-y="-511.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-506.13" />
-        <stem>down</stem>
       </note>
-      <note default-x="102.22" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -3147,31 +3123,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="126.64" default-y="-476.13">
-        <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="151.05" default-y="-466.13">
+      <note>
         <pitch>
           <step>F</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3180,7 +3137,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -3188,21 +3144,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="16">
-      <note default-x="13.96" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-486.13" />
-        <stem>down</stem>
       </note>
-      <note default-x="141.61" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -3212,31 +3184,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="166.02" default-y="-481.13">
-        <pitch>
-          <step>C</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="190.43" default-y="-476.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3245,7 +3198,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -3253,66 +3205,62 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="17">
-      <note default-x="90.1" default-y="-451.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>24</duration>
         <tie type="start" />
         <voice>1</voice>
         <type>half</type>
-        <stem>down</stem>
         <notations>
           <tied type="start" />
         </notations>
       </note>
-      <note default-x="168.17" default-y="-451.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note default-x="195.08" default-y="-456.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note default-x="217.18" default-y="-451.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note default-x="239.28" default-y="-456.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3321,16 +3269,15 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" bracket="no" />
         </notations>
       </note>
-      <note default-x="261.39" default-y="-461.13">
+      <note>
         <pitch>
           <step>G</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3339,14 +3286,13 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="283.49" default-y="-471.13">
+      <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3355,7 +3301,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -3363,21 +3308,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="18">
-      <note default-x="13.96" default-y="-476.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-476.13" />
-        <stem>down</stem>
       </note>
-      <note default-x="90.71" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -3387,31 +3348,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="112.81" default-y="-476.13">
-        <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="134.91" default-y="-466.13">
+      <note>
         <pitch>
           <step>F</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -3420,7 +3362,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -3428,42 +3369,39 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="19">
-      <note default-x="13.96" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <slur type="start" bezier-x="13.562735" bezier-y="11.693169" number="1" />
         </notations>
       </note>
-      <note default-x="40.87" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
-      <note default-x="67.77" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="85.78" default-y="-486.13" />
-        <stem>down</stem>
         <notations>
           <slur type="stop" number="1" bezier-x="-13.562735" bezier-y="11.693169" />
         </notations>
@@ -3575,7 +3513,7 @@ encouraged to ad lib them with their right hand.</words>
     <measure number="33">
       <direction placement="above">
         <direction-type>
-          <words default-y="0.36" relative-y="10">optional ad lib till 39</words>
+          <words default-y="0.36" relative-y="10">optional ad lib till 41</words>
         </direction-type>
       </direction>
       <direction placement="below">
@@ -4102,90 +4040,84 @@ encouraged to ad lib them with their right hand.</words>
           </dynamics>
         </direction-type>
       </direction>
-      <note default-x="302.94" default-y="-516.13">
+      <note>
         <pitch>
           <step>C</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
       </note>
-      <note default-x="333.89" default-y="-511.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
     </measure>
     <measure number="57">
-      <note default-x="13.96" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>24</duration>
         <tie type="start" />
         <voice>1</voice>
         <type>half</type>
-        <stem>down</stem>
         <notations>
           <tied type="start" />
         </notations>
       </note>
-      <note default-x="83.59" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note default-x="114.53" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note default-x="136.63" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note default-x="158.74" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4194,16 +4126,15 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" bracket="no" />
         </notations>
       </note>
-      <note default-x="183.15" default-y="-496.13">
+      <note>
         <pitch>
           <step>G</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4212,14 +4143,13 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="207.56" default-y="-506.13">
+      <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4228,7 +4158,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -4236,21 +4165,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="58">
-      <note default-x="13.96" default-y="-511.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-506.13" />
-        <stem>down</stem>
       </note>
-      <note default-x="102.22" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -4260,31 +4205,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="126.64" default-y="-476.13">
-        <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="151.05" default-y="-466.13">
+      <note>
         <pitch>
           <step>F</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4293,7 +4219,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -4301,21 +4226,37 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="59">
-      <note default-x="13.96" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-486.13" />
-        <stem>down</stem>
       </note>
-      <note default-x="141.61" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -4325,31 +4266,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="166.02" default-y="-481.13">
-        <pitch>
-          <step>C</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="190.43" default-y="-476.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4358,7 +4280,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -4366,66 +4287,62 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="60">
-      <note default-x="90.1" default-y="-451.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>24</duration>
         <tie type="start" />
         <voice>1</voice>
         <type>half</type>
-        <stem>down</stem>
         <notations>
           <tied type="start" />
         </notations>
       </note>
-      <note default-x="168.17" default-y="-451.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>6</duration>
         <tie type="stop" />
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tied type="stop" />
         </notations>
       </note>
-      <note default-x="195.08" default-y="-456.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">continue</beam>
         <beam number="2">begin</beam>
       </note>
-      <note default-x="217.18" default-y="-451.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>3</duration>
         <voice>1</voice>
         <type>16th</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <beam number="2">end</beam>
       </note>
-      <note default-x="239.28" default-y="-456.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4434,16 +4351,15 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <tuplet type="start" bracket="no" />
         </notations>
       </note>
-      <note default-x="261.39" default-y="-461.13">
+      <note>
         <pitch>
           <step>G</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4452,14 +4368,13 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="283.49" default-y="-471.13">
+      <note>
         <pitch>
           <step>E</step>
           <alter>-1</alter>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4468,7 +4383,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -4481,21 +4395,37 @@ encouraged to ad lib them with their right hand.</words>
           <words font-style="italic">rit. e rubato – flourish to close</words>
         </direction-type>
       </direction>
-      <note default-x="13.96" default-y="-476.13">
+      <note>
         <pitch>
           <step>D</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="31.96" default-y="-476.13" />
-        <stem>down</stem>
       </note>
-      <note default-x="90.71" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>4</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+        </time-modification>
+        <beam number="1">begin</beam>
+        <notations>
+          <tuplet type="start" bracket="no" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
           <octave>5</octave>
         </pitch>
         <duration>4</duration>
@@ -4505,31 +4435,12 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-        <notations>
-          <tuplet type="start" bracket="no" />
-        </notations>
-      </note>
-      <note default-x="112.81" default-y="-476.13">
-        <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>4</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-        </time-modification>
-        <stem>down</stem>
         <beam number="1">continue</beam>
       </note>
-      <note default-x="134.91" default-y="-466.13">
+      <note>
         <pitch>
           <step>F</step>
-          <octave>6</octave>
+          <octave>5</octave>
         </pitch>
         <duration>4</duration>
         <voice>1</voice>
@@ -4538,7 +4449,6 @@ encouraged to ad lib them with their right hand.</words>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
-        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <tuplet type="stop" />
@@ -4546,42 +4456,39 @@ encouraged to ad lib them with their right hand.</words>
       </note>
     </measure>
     <measure number="62">
-      <note default-x="13.96" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">begin</beam>
         <notations>
           <slur type="start" bezier-x="13.562735" bezier-y="11.693169" number="1" />
         </notations>
       </note>
-      <note default-x="40.87" default-y="-486.13">
+      <note>
         <pitch>
           <step>B</step>
           <alter>-1</alter>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <beam number="1">end</beam>
       </note>
-      <note default-x="67.77" default-y="-491.13">
+      <note>
         <pitch>
           <step>A</step>
-          <octave>5</octave>
+          <octave>4</octave>
         </pitch>
         <duration>36</duration>
         <voice>1</voice>
         <type>half</type>
         <dot default-x="85.78" default-y="-486.13" />
-        <stem>down</stem>
         <notations>
           <slur type="stop" number="1" bezier-x="-13.562735" bezier-y="11.693169" />
           <fermata type="upright" />
