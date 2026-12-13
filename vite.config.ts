@@ -37,6 +37,16 @@ export default defineConfig({
   },
   build: {
     rollupOptions: {
+      output: {
+        // Sheet music keeps its filename (stable, shareable links like
+        // assets/such-times.pdf); everything else gets a content hash.
+        assetFileNames: (asset) => {
+          const name = asset.names?.[0] ?? '';
+          return /\.(pdf|musicxml)$/i.test(name)
+            ? 'assets/[name][extname]'
+            : 'assets/[name]-[hash][extname]';
+        },
+      },
       input: {
         index: resolve(__dirname, 'index.html'),
         ...Object.fromEntries(

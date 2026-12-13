@@ -72,14 +72,14 @@ This is the tradition known as secular solstice…
 
 ## Adding sheet music
 
-Put files in `content/scores/` named `<song-slug>--<version>.<ext>`, where `<ext>` is `pdf` or `musicxml`:
+Put files in `content/scores/` named `<song-slug>.<ext>`, where `<ext>` is `pdf` or `musicxml`:
 
 ```
-content/scores/such-times--solo-vocal.pdf
-content/scores/such-times--solo-vocal.musicxml
+content/scores/such-times.pdf
+content/scores/such-times.musicxml
 ```
 
-The songbook lists each version under its song as "Sheet music: solo vocal — PDF · MusicXML" (whichever formats exist). The slug must match the song's `.cho` filename. To make a PDF from MusicXML: `mscore -o out.pdf in.musicxml`.
+The songbook shows a "Sheet music: PDF · MusicXML" line under that song (whichever formats exist), and the built site serves them at stable URLs: `assets/such-times.pdf`. The slug must match the song's `.cho` filename. If a song has more than one arrangement, name the extras `<song-slug>--<version>.<ext>` (e.g. `such-times--satb.pdf`); they're listed with their version name. To make a PDF from MusicXML: `mscore -o out.pdf in.musicxml`.
 
 ## Deck controls (`/deck/`)
 

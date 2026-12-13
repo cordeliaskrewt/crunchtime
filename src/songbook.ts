@@ -121,10 +121,13 @@ function renderScores(slug: string, scores: Score[] | undefined): string {
           ? `<a href="${escapeHtml(score.files.pdf)}" target="_blank" rel="noopener">PDF</a>`
           : '',
         score.files.musicxml
-          ? `<a href="${escapeHtml(score.files.musicxml)}" download="${escapeHtml(`${slug}--${score.version}.musicxml`)}">MusicXML</a>`
+          ? `<a href="${escapeHtml(score.files.musicxml)}" download="${escapeHtml(`${slug}${score.version ? `--${score.version}` : ''}.musicxml`)}">MusicXML</a>`
           : '',
       ].filter(Boolean);
-      return `<li><span class="score-version">${escapeHtml(score.version.replaceAll('-', ' '))}</span> ${links.join(' · ')}</li>`;
+      const label = score.version
+        ? `<span class="score-version">${escapeHtml(score.version.replaceAll('-', ' '))}</span> `
+        : '';
+      return `<li>${label}${links.join(' · ')}</li>`;
     })
     .join('');
   return `<div class="song-scores no-print"><span class="song-scores-label">Sheet music</span><ul>${items}</ul></div>`;

@@ -82,10 +82,6 @@
 </credit-words>
     <credit-words>Lyrics J.R.R. Tolkien (Fellowship of the Ring, 1954) </credit-words>
   </credit>
-  <credit page="1">
-    <credit-type>subtitle</credit-type>
-    <credit-words default-x="616.93" default-y="1453.9" justify="center" valign="top" font-size="14">Voice, violin, and chords</credit-words>
-  </credit>
   <part-list>
     <score-part id="P1">
       <part-name>Voice</part-name>
@@ -134,11 +130,6 @@
           <line>2</line>
         </clef>
       </attributes>
-      <direction placement="above">
-        <direction-type>
-          <words font-style="italic">If pianist: ad lib left-hand flourishes to simulate bass throughout</words>
-        </direction-type>
-      </direction>
       <direction placement="above" system="only-top">
         <direction-type>
           <metronome parentheses="no" default-x="-37.68" default-y="3.11" relative-y="20">
@@ -152,6 +143,14 @@
           <words />
         </direction-type>
         <sound tempo="60" />
+      </direction>
+      <direction placement="above">
+        <direction-type>
+          <words enclosure="rectangle" justify="left" font-size="9" default-x="-70" default-y="95">The chords can be done with piano and/or guitar.
+There are a lot of bass flourishes in the Crimson source
+that are not on this page, so a piano player would be
+encouraged to ad lib them with their right hand.</words>
+        </direction-type>
       </direction>
       <note>
         <rest />
